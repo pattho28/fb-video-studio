@@ -1,0 +1,7 @@
+libraqm0
+libfreetype6
+libharfbuzz0b
+libfribidi0
+fonts-noto-core
+fonts-noto-color-emoji
+ffmpeg
